@@ -1,4 +1,4 @@
-# Iris MLOps Practice
+# Iris ML Project
 
 ## Project
 
