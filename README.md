@@ -1,8 +1,14 @@
 # Iris MLOps Practice
 
-## Project
+## Project Overview
 
-This project trains a Logistic Regression model on the Iris dataset.
+This project demonstrates a simple machine learning workflow using the Iris dataset while practicing MLOps fundamentals such as:
+
+- Virtual environments
+- Git and GitHub
+- Project structure
+- Model training
+- Model prediction
 
 ## Project Structure
 
