@@ -5,4 +5,4 @@
 models/*.pkl
 
 # Data
-data/raw
+data/raw/iris.csv

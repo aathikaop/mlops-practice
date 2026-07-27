@@ -1,4 +1,7 @@
-# Iris MLops Project
+
+# Iris ML Practice
+
+
 ## Project Overview
 
 This project demonstrates a simple machine learning workflow using the Iris dataset while practicing MLOps fundamentals such as:
